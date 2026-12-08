@@ -14,7 +14,6 @@ try {
 
     $forum->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
     $forum->setAttribute(PDO::ATTR_DEFAULT_FETCH_MODE, PDO::FETCH_ASSOC);
-
 } catch (PDOException $e) {
     die("Databasfel: " . htmlspecialchars($e->getMessage()));
 }
